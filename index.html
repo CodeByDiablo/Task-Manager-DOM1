@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Task Manager</h1>
+
+    <div class="controls">
+      <input type="text" id="taskInput" placeholder="Enter Task">
+
+      <select id="category">
+        <option value="Study">Study</option>
+        <option value="Work">Work</option>
+        <option value="Personal">Personal</option>
+      </select>
+
+      <button id="addTask">Add Task</button>
+
+      <button id="themeBtn">🌙 Toggle Theme</button>
+    </div>
+
+    <section>
+      <h2>Tasks</h2>
+      <div id="taskContainer"></div>
+    </section>
+
+    <section class="pipeline">
+      <h2>Browser Rendering Pipeline</h2>
+
+      <pre>
+HTML
+ ↓
+Parsing
+ ↓
+Tokenization
+ ↓
+DOM Tree
+
+CSS
+ ↓
+CSSOM Tree
+
+DOM Tree + CSSOM Tree
+ ↓
+Render Tree
+      </pre>
+    </section>
+
+    <section class="event-demo">
+
+      <h2>Event Propagation Demo</h2>
+
+      <div id="grandparent">
+        Grandparent
+        <div id="parent">
+          Parent
+          <button id="child">
+            Click Me
+          </button>
+        </div>
+      </div>
+
+      <p>Open console to see Bubbling & Capturing.</p>
+
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
